@@ -1,7 +1,169 @@
 <!doctype html>
-<html>
-  <head><meta charset="utf-8"><title>kbfixit22-dot</title></head>
-  <body>
-    <p>Nothing to see here.</p>
-  </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigiPeace Apps</title>
+<meta name="description" content="Small, useful, slightly playful mobile apps — including ElfAnt and Game Night.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fdf6ec;
+    --card: #ffffff;
+    --ink: #2b2b38;
+    --muted: #6b6b7a;
+    --accent: #5b6ef5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 2.1rem;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin: 0;
+  }
+  .bio {
+    margin: 36px 0 44px;
+    font-size: 1.02rem;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .bio p {
+    margin: 0 0 16px;
+  }
+  .bio p:last-child {
+    margin-bottom: 0;
+  }
+  h2.section-label {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 700;
+    margin: 0 0 16px;
+  }
+  .apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+  .app-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 2px 8px rgba(43, 43, 56, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  a.app-card:hover {
+    box-shadow: 0 4px 14px rgba(43, 43, 56, 0.1);
+  }
+  .app-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex: none;
+  }
+  .app-icon img {
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    display: block;
+  }
+  .app-icon.gamenight {
+    background: linear-gradient(135deg, #ff8a5c, #ff6b6b);
+  }
+  .app-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+  }
+  .app-desc {
+    font-size: 0.92rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .app-link {
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 600;
+    margin-top: auto;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding-top: 24px;
+    border-top: 1px solid rgba(43, 43, 56, 0.08);
+  }
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  footer a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>DigiPeace Apps</h1>
+      <p class="tagline">Small, useful, slightly playful mobile apps.</p>
+    </header>
+
+    <div class="bio">
+      <p>DigiPeace Apps is an independent app studio building small, useful, and slightly playful mobile experiences.</p>
+      <p>Our flagship app, <strong>ElfAnt (Never Forget)</strong>, turns everyday task and habit management into something you actually want to open — a gamified XP and streak system paired with Memo, an elephant companion who nudges, celebrates, and keeps you accountable. It syncs with Google Calendar, supports focus sessions and journaling, and lets you share tasks with anyone as a scannable card, no account required on either end.</p>
+      <p><strong>Game Night</strong> brings that same spirit to time with friends, built around shareable score cards that turn an evening into something worth posting and looking back on.</p>
+      <p>Across our apps, we care about the same things: fast, offline-first software, a bit of personality in the details, and features that make staying connected — to your goals or to your people — feel lighter instead of like one more chore.</p>
+    </div>
+
+    <h2 class="section-label">Our Apps</h2>
+    <div class="apps">
+      <a class="app-card" href="ElFant/">
+        <span class="app-icon"><img src="ElFant/icon.png" alt=""></span>
+        <p class="app-name">ElfAnt — Never Forget</p>
+        <p class="app-desc">A friendly, gamified task and habit tracker with Memo the elephant keeping you on track.</p>
+        <span class="app-link">Learn more &rarr;</span>
+      </a>
+      <div class="app-card">
+        <span class="app-icon gamenight">🎲</span>
+        <p class="app-name">Game Night</p>
+        <p class="app-desc">A party game app built around shareable score cards — post the highlights, not just the score.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Questions or feedback? <a href="mailto:kbfixit22@gmail.com">kbfixit22@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
 </html>
