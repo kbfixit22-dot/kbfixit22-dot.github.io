@@ -14,9 +14,9 @@
 </div></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="meta">2Fish4Life, by DigiPeace LLC. Effective 30 November 2026.</p>
+<p class="meta">2Fish4Life, by DigiPeace LLC. Effective 6 December 2026.</p>
 
-<p>2Fish4Life is a fishing app for iPhone and Android. It shows bite times, tides, the marine forecast and warnings, buoy readings, sea temperature, the barometer, nearby charted structure and links to the fishing rules for the spot you pick. This policy explains what the app does with your information. In short: there is no account, your location and saved places stay on your phone, the weather and ocean services get only a rounded position or a station number, and the app shows ads from Google AdMob.</p>
+<p>2Fish4Life is a fishing app for iPhone and Android. It shows bite times, tides, the marine forecast and warnings, buoy readings, sea temperature, the barometer, nearby charted structure, fish in season with size and bag limits, and links to the fishing rules for the spot you pick. This policy explains what the app does with your information. In short: there is no account, your location and saved places stay on your phone, the weather and ocean services get only a rounded position or a station number, and the app shows ads from Google AdMob.</p>
 
 <h2>Who we are</h2>
 <p>2Fish4Life is published by DigiPeace LLC ("DigiPeace", "we"). Contact details are at the end of this policy.</p>
@@ -26,13 +26,14 @@
 
 <h2>What stays on your phone</h2>
 <ul>
-  <li><strong>Your location.</strong> With your permission, the app reads your phone's location while you use it, to plan for where you are. Your exact position is used on the phone and is not sent anywhere as it is (see the next section for the rounded positions that are sent).</li>
+  <li><strong>Your location.</strong> With your permission, the app reads your phone's location while you use it, to plan for where you are. It never asks for location in the background. Your exact position is used on the phone and is not sent anywhere as it is (see the next section for the rounded positions that are sent).</li>
   <li><strong>Saved places and settings</strong> (your spots, night mode, units, the day you picked) are stored only in the app's storage on your phone.</li>
   <li><strong>Downloaded data</strong> (tide tables, buoy readings, sea temperature, forecasts and chart data) is kept on your phone so the app works with no signal.</li>
+  <li><strong>Fish in season.</strong> The fish list, seasons, size and bag limits, and fish pictures are built into the app. Picking a state or spot to see them sends nothing.</li>
   <li><strong>Barometer.</strong> On phones with a pressure sensor the app reads it (on iPhone this needs Motion &amp; Fitness permission). Readings stay on the phone.</li>
   <li><strong>Notifications.</strong> If you allow them, the app can show a notification on your phone when a new gale-or-stronger marine warning comes in for your area. These are created on the phone; no push-notification server is involved.</li>
 </ul>
-<p>Deleting the app deletes all of this.</p>
+<p>Deleting the app deletes all of this. On Android the app turns off cloud backup, so none of it is copied to your Google account.</p>
 
 <h2>What the app sends, and to whom</h2>
 <p>To fetch forecasts and ocean data, the app contacts the public services below directly from your phone. It sends only what each one needs. Each request names the app (2Fish4Life by DigiPeace) as those services ask; it doesn't include your name, an account or an advertising identifier. Like any internet request, each service can see your device's IP address.</p>
@@ -45,7 +46,7 @@
     <tr><td>NOAA CoastWatch (ERDDAP), U.S. government</td><td>Sea surface temperature</td><td>A box about 220 km (120 nautical miles) across, centred on your spot rounded to 0.5° (about 55 km).</td></tr>
     <tr><td>National Weather Service (api.weather.gov), U.S. government</td><td>Marine zone forecasts, marine and storm warnings</td><td>Your spot rounded to 0.1° (about 10 km) to find the marine zone and warnings, then the zone's code.</td></tr>
     <tr><td>MET Norway (api.met.no)</td><td>Wind, weather and pressure forecast; warnings in Norway</td><td>Your spot rounded to 0.1° (about 10 km), and your height above sea level rounded to 50 m when the phone knows it.</td></tr>
-    <tr><td>NOAA Office of Coast Survey, ENC Direct (encdirect.noaa.gov), U.S. government</td><td>Nautical chart data: depths, wrecks, rocks, buoys</td><td>A square about 8 km across around your spot, placed on a 0.02° grid (about 2 km).</td></tr>
+    <tr><td>NOAA Office of Coast Survey, ENC Direct (encdirect.noaa.gov), U.S. government</td><td>Nautical chart data: depths, wrecks, rocks, buoys</td><td>A square about 8 km across around your spot, placed on a 0.02° grid (about 2 km). When you widen the structure list past a mile, zoom or scroll the chart out, or get ready for no signal: whole squares of a fixed 0.5° grid (about 55 km by 40 km), only those within about 40 miles (64 km) of your spot; never the spot itself.</td></tr>
     <tr><td>Apple (iPhone only)</td><td>Place search, and which state a spot is in</td><td>The text you type in the search box. If no NOAA tide station is near the spot, your spot rounded to 0.1° (about 10 km), once, to find the state for the fishing rules.</td></tr>
     <tr><td>OpenStreetMap Nominatim (OpenStreetMap Foundation)</td><td>The same, on Android, or when Apple can't answer</td><td>The same as for Apple: the text you type, or the spot rounded to 0.1°.</td></tr>
   </tbody>
