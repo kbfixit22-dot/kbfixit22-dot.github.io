@@ -3,3 +3,6 @@ google.com, pub-3592077876305340, DIRECT, f08c47fec0942fa0
 
 # PubMatic (Open Bidding via AdMob), approved 2026-12-29
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
+
+# OpenX (Open Bidding via AdMob), approved 2026-12-29
+openx.com, 699660929, DIRECT, 6a698e2ec38604c6
