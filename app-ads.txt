@@ -1,2 +1,5 @@
 # Shared AdMob account for Game Night, ElfAnt (Never Forget) and 2Fish4Life
 google.com, pub-3592077876305340, DIRECT, f08c47fec0942fa0
+
+# PubMatic (Open Bidding via AdMob), approved 2026-12-29
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
